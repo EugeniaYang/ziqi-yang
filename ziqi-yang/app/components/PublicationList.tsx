@@ -3,7 +3,7 @@ import { publications } from "../data/publications";
 export default function PublicationList({ ids }: { ids?: string[] }) {
   const items = ids
     ? ids.map((id) => publications.find((paper) => paper.id === id)!)
-    : publications;
+    : publications.filter((paper) => paper.kind !== "workshop");
 
   return (
     <ul className="space-y-6">
@@ -22,6 +22,7 @@ export default function PublicationList({ ids }: { ids?: string[] }) {
             <span className="research-tag">{paper.venue}</span>
             {paper.note && <span className="text-xs font-medium">{paper.note}</span>}
             {paper.doi && <a className="text-link" href={`https://doi.org/${paper.doi}`} target="_blank" rel="noopener noreferrer" aria-label={`DOI for ${paper.title}`}>DOI ↗</a>}
+            {paper.arxiv && <a className="text-link" href={`https://arxiv.org/abs/${paper.arxiv}`} target="_blank" rel="noopener noreferrer" aria-label={`arXiv entry for ${paper.title}`}>arXiv ↗</a>}
             {paper.pdf && <a className="text-link" href={paper.pdf} target="_blank" rel="noopener noreferrer" aria-label={`PDF of ${paper.title}`}>PDF ↗</a>}
           </div>
         </li>

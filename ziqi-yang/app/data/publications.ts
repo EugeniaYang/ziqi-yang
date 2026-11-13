@@ -3,6 +3,8 @@ export type Publication = {
   title: string;
   authors: string;
   venue: string;
+  kind?: "workshop";
+  arxiv?: string;
   doi?: string;
   pdf?: string;
   note?: string;
@@ -10,10 +12,30 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    id: "wish2026",
+    kind: "workshop",
+    title: "Women's Genetic Health as Family Information Work: Implications for AI-enabled Health Systems",
+    authors: "Ziqi Yang, Yunan Chen, and Daniel A. Epstein.",
+    venue: "WISH @ AMIA 2026",
+    note: "Work summary",
+    pdf: "/files/wish2026-family-information-work.pdf",
+  },
+  {
+    id: "cscw-workshop2026",
+    kind: "workshop",
+    title: "Women's Genetic Health as Family Cooperative Work: Empirical Findings and a Case for Participatory AI",
+    authors: "Ziqi Yang, Yunan Chen, and Daniel A. Epstein.",
+    venue: "CSCW 2026 Workshop",
+    note: "Women's Health as Cooperative Work: Participatory AI Across Care, Community, and Policy · Position paper",
+    arxiv: "2611.14871",
+    pdf: "https://arxiv.org/pdf/2611.14871",
+  },
+  {
     id: "amia2026",
     title: "Family Context, Reproductive Experiences, and Digital Engagement in Relation to Women's Genetic Health Knowledge, Perceptions, and Communication",
     authors: "Ziqi Yang, Weijun Li, Di Hu, Daniel A. Epstein, and Yunan Chen.",
     venue: "AMIA 2026",
+    pdf: "/files/amia2026-family-genetic-health.pdf",
     note: "Accepted",
   },
   {

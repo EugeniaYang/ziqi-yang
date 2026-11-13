@@ -93,6 +93,7 @@ export default function Home() {
           <Link href="/research#publications" className="text-link text-sm">All publications →</Link>
         </div>
         <PublicationList ids={["amia2026", "chi2026", "recover", "jamia-edits", "talk2care"]} />
+        <p className="mt-6 text-sm"><Link href="/research#workshop-papers" className="text-link">Workshop papers: WISH @ AMIA 2026 and CSCW 2026 →</Link></p>
       </section>
 
       <section>

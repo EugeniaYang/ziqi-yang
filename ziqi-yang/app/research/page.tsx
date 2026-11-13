@@ -114,6 +114,7 @@ export default function ResearchPage() {
         <a className="text-link" href="#ambient-clinical-ai">Clinical AI</a>
         <a className="text-link" href="#family-genetic-health">Family health</a>
         <a className="text-link" href="#publications">Publications</a>
+        <a className="text-link" href="#workshop-papers">Workshop papers</a>
       </nav>
       <div className="space-y-10">
         {projects.map((project) => (
@@ -125,6 +126,7 @@ export default function ResearchPage() {
             </ul>
             <div className="mt-5 flex flex-wrap gap-2">{project.tags.map((tag) => <span key={tag} className="research-tag">{tag}</span>)}</div>
             {project.papers && <div className="mt-6 border-t border-[var(--tea-rose-red)] pt-5"><PublicationList ids={project.papers} /></div>}
+            {project.id === "family-genetic-health" && <a className="text-link mt-4 inline-block text-sm" href="#workshop-papers">Related workshop papers: WISH @ AMIA 2026 and CSCW 2026 →</a>}
             {project.video && <a className="text-link mt-4 inline-block text-sm" href={project.video} target="_blank" rel="noopener noreferrer">Watch the Talk2Care video ↗</a>}
           </section>
         ))}
@@ -132,6 +134,10 @@ export default function ResearchPage() {
       <section id="publications" className="mt-16 scroll-mt-8">
         <h2 className="section-title">Publications</h2>
         <PublicationList />
+      </section>
+      <section id="workshop-papers" className="mt-16 scroll-mt-8">
+        <h2 className="section-title">Workshop Papers</h2>
+        <PublicationList ids={["wish2026", "cscw-workshop2026"]} />
       </section>
     </main>
   );

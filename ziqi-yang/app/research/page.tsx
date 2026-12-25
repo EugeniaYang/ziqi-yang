@@ -50,10 +50,10 @@ const projects = [
     points: [
       "Designed and conducted a mixed-method survey with 249 U.S. women on sharing health experiences influenced by genetic factors within families.",
       "Combined thematic analysis with ordinal logistic regression, Spearman's correlation, and chi-square analyses to examine relationships among reproductive experiences, family context, digital engagement, and genetic-health knowledge and communication.",
-      "Also conducting a systematic review of 320 ACM papers to identify requirements for women-centered health technologies and cross-generational communication.",
+      "Conducted a systematic review of 320 archival HCI papers on women's health, synthesizing health topics, technologies, stakeholders, and sociocultural factors. This work was accepted to CHI 2027, with publication requirements pending.",
     ],
     tags: ["Women's Health", "Family Communication", "Genetic Health", "Mixed Methods"],
-    papers: ["chi2026", "amia2026"],
+    papers: ["chi2027", "chi2026", "amia2026"],
   },
   {
     id: "llm-healthcare",
@@ -66,7 +66,7 @@ const projects = [
       "Used annotation-based evaluation to assess response quality, accuracy, hallucinations, and safety risks, alongside interviews, mixed-method user studies, longitudinal deployments, and computational analyses. Talk2Care received an IMWUT Distinguished Paper Award.",
     ],
     tags: ["Conversational AI", "Healthcare", "Voice Interfaces", "AI Evaluation"],
-    papers: ["talk2care", "recover", "cardioai"],
+    papers: ["talk2care", "recover", "cardioai", "ubicomp-privacy2026"],
     video: "https://youtu.be/fMMDN7gZGjs",
   },
   {
@@ -137,7 +137,7 @@ export default function ResearchPage() {
       </section>
       <section id="workshop-papers" className="mt-16 scroll-mt-8">
         <h2 className="section-title">Workshop Papers</h2>
-        <PublicationList ids={["wish2026", "cscw-workshop2026"]} />
+        <PublicationList ids={["wish2026", "cscw-workshop2026", "ubicomp-privacy2026"]} />
       </section>
     </main>
   );

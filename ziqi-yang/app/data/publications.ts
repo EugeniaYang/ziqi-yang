@@ -12,6 +12,23 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    id: "chi2027",
+    title: "Women's Health in HCI: A Systematic Review",
+    authors: "Ziqi Yang, Weijun Li, Seungmin Jeong, Jamie Lee, Yunan Chen, and Daniel A. Epstein.",
+    venue: "CHI 2027",
+    note: "Accepted · Publication requirements pending",
+  },
+  {
+    id: "ubicomp-privacy2026",
+    kind: "workshop",
+    title: "Privacy Challenges in Patient-Provider Communication: Risks and Design Implications for AI-Powered Tools in Post Treatment Cancer Care",
+    authors: "Yuxuan Lu, Kevin Chen, Ziqi Yang, Dakuo Wang, and Yao Du.",
+    venue: "UbiComp Companion 2026",
+    note: "Workshop paper · Published",
+    doi: "10.1145/3798063.3837406",
+    pdf: "/files/ubicomp2026-patient-provider-privacy.pdf",
+  },
+  {
     id: "wish2026",
     kind: "workshop",
     title: "Women's Genetic Health as Family Information Work: Implications for AI-enabled Health Systems",

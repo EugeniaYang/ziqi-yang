@@ -29,7 +29,7 @@ export default function Home() {
       <section className="mb-14">
         <h2 className="section-title">News</h2>
         <ul className="space-y-4">
-          <li><span className="research-tag mr-2">2026.12</span>Our paper &ldquo;Women&apos;s Health in HCI: A Systematic Review&rdquo; was accepted to CHI 2027, with publication preparation underway.</li>
+          <li><span className="research-tag mr-2">2026.12</span>Our paper &ldquo;Women&apos;s Health in HCI: A Systematic Review&rdquo; was accepted to CHI 2027.</li>
           <li><span className="research-tag mr-2">2026.12</span>Our UbiComp Companion workshop paper on privacy in AI-powered patient–provider communication is now available in the ACM Digital Library.</li>
           <li><span className="research-tag mr-2">2026</span>Our paper on family context and women&apos;s genetic health knowledge and communication was accepted to AMIA 2026.</li>
           <li><span className="research-tag mr-2">Summer 2026</span>I joined Adobe Research as a Research Intern to explore streaming voice interaction for creative image editing.</li>
@@ -60,7 +60,7 @@ export default function Home() {
             </div>
             <div className="p-5">
               <h3 className="mb-2 text-lg font-semibold">Women&apos;s Health and Family Communication</h3>
-              <p className="mb-2 text-sm font-medium">CHI 2027 (accepted) · CHI 2026 · AMIA 2026</p>
+              <p className="mb-2 text-sm font-medium">CHI 2027 (Accepted) · CHI 2026 · AMIA 2026</p>
               <p className="mb-4 text-sm leading-relaxed">A systematic review of 320 HCI papers and a mixed-method survey with 249 U.S. women, examining women&apos;s health technologies and family communication.</p>
               <Link className="text-link" href="/research#family-genetic-health">Explore project →</Link>
             </div>

@@ -39,7 +39,7 @@ const projects = [
     points: [
       "Designed and conducted a mixed-method survey with 249 U.S. women on sharing health experiences influenced by genetic factors within families.",
       "Combined thematic analysis with ordinal logistic regression, Spearman's correlation, and chi-square analyses to examine relationships among reproductive experiences, family context, digital engagement, and genetic-health knowledge and communication.",
-      "Conducted a systematic review of 320 archival HCI papers on women's health, synthesizing health topics, technologies, stakeholders, and sociocultural factors. This work was accepted to CHI 2027, with publication requirements pending.",
+      "Conducted a systematic review of 320 archival HCI papers on women's health, synthesizing health topics, technologies, stakeholders, and sociocultural factors. This work was accepted to CHI 2027.",
     ],
     tags: ["Women's Health", "Family Communication", "Genetic Health", "Mixed Methods"],
     papers: ["chi2027", "chi2026", "amia2026"],

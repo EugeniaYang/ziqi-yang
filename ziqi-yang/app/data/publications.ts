@@ -16,7 +16,7 @@ export const publications: Publication[] = [
     title: "Women's Health in HCI: A Systematic Review",
     authors: "Ziqi Yang, Weijun Li, Seungmin Jeong, Jamie Lee, Yunan Chen, and Daniel A. Epstein.",
     venue: "CHI 2027",
-    note: "Accepted · Publication requirements pending",
+    note: "Accepted",
   },
   {
     id: "ubicomp-privacy2026",

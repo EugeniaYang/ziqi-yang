@@ -3,7 +3,7 @@ import PublicationList from "../components/PublicationList";
 
 export const metadata: Metadata = {
   title: "Research | Ziqi Yang",
-  description: "Human–AI interaction research spanning voice agents, creative tools, personal health software, and clinical AI.",
+  description: "Human–AI interaction research spanning voice agents, creative tools, and clinical AI.",
 };
 
 const projects = [
@@ -18,17 +18,6 @@ const projects = [
       "Led formative studies with 7 participants and a within-subject user study with 6 participants against a turn-based baseline. Combined behavioral event logs, NASA-TLX, Creativity Support Index, and interviews to evaluate workload, creativity support, and perceived control.",
     ],
     tags: ["Voice Agents", "Creative Tools", "Human–AI Collaboration", "Mixed Methods"],
-  },
-  {
-    id: "personal-health-agents",
-    title: "AI-Assisted Personal Health Software Development",
-    role: "Graduate Student Researcher · UC Irvine",
-    date: "2026–Present · Ongoing",
-    points: [
-      "Curated 124 web records documenting health-related personal software, preserving source provenance and screening metadata.",
-      "Conducting qualitative content analysis of LLM- and AI-agent-assisted development to examine health goals, data practices, customization, and verification challenges. This ongoing work aims to inform user-configurable personal health agents.",
-    ],
-    tags: ["Personal Health Informatics", "AI-Assisted Development", "Qualitative Analysis"],
   },
   {
     id: "ambient-clinical-ai",
@@ -110,7 +99,6 @@ export default function ResearchPage() {
       <p className="mb-8 max-w-2xl leading-relaxed">I build and study interactive AI systems, connecting technical prototyping with empirical research on how people use, evaluate, and control them.</p>
       <nav aria-label="Research sections" className="mb-12 flex flex-wrap gap-3 text-sm">
         <a className="text-link" href="#voice-agents">Voice agents</a>
-        <a className="text-link" href="#personal-health-agents">Personal health</a>
         <a className="text-link" href="#ambient-clinical-ai">Clinical AI</a>
         <a className="text-link" href="#family-genetic-health">Family health</a>
         <a className="text-link" href="#publications">Publications</a>

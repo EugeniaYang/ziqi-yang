@@ -55,18 +55,6 @@ export default function Home() {
             </div>
           </article>
           <article className="research-card">
-            <div className="flex min-h-40 flex-col justify-center gap-3 bg-[var(--vanilla)] p-6 text-[#463541]">
-              <span className="text-xs font-semibold tracking-widest">UC IRVINE · ONGOING</span>
-              <p className="text-2xl font-semibold" style={{ color: "inherit" }}>Personal health, personal tools.</p>
-              <p className="text-sm" style={{ color: "inherit" }}>AI-assisted development × everyday needs</p>
-            </div>
-            <div className="p-5">
-              <h3 className="mb-2 text-lg font-semibold">AI-Assisted Personal Health Software</h3>
-              <p className="mb-4 text-sm leading-relaxed">Investigating how people use LLMs and AI agents to develop personal health software, with attention to customization, data practices, and verification.</p>
-              <Link className="text-link" href="/research#personal-health-agents">Explore project →</Link>
-            </div>
-          </article>
-          <article className="research-card">
             <div className="flex h-48 items-center justify-center bg-[#fef9fb] p-5">
               <Image src="/projects/family-tree-annotate-final.svg" alt="Family tree illustrating genetic health experiences across generations" width={600} height={400} className="max-h-full w-auto object-contain" />
             </div>
